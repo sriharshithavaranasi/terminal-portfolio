@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "name": "Sri Harshitha Varanasi",
+    "first": "Harshitha",
+    "last": "Varanasi",
+    "terminalUser": "harshitha",
+    "github": "sriharshithavaranasi",
+    "storagePrefix": "harshitha",
+    "tagline": "AI security engineer & researcher",
+    "location": "Athens, GA",
+    "resume": "Sri-Harshitha-Varanasi-Resume.pdf"
+  },
+  "about": {
+    "bio": "I’m Sri Harshitha Varanasi, a computer science student at the University of Georgia’s Morehead Honors College. I study what happens when someone sounds confident enough to change an AI model’s answer.",
+    "extra": "That question took me from a 540-response study to building safeguards for AI agents. Away from the lab, I teach advanced Telugu, write about geopolitics, and build things like the tiny camera I carry on my backpack.",
+    "education": "B.S. in Computer Science · Statistics minor",
+    "date": "Expected May 2028",
+    "certificates": "Applied Data Science, Cybersecurity and Privacy, AI – Computing",
+    "certifications": "Google AI, Cybersecurity, Data Analytics"
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/sriharshithavaranasi"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sri-harshitha-varanasi-274540229/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sriharshitha.varanasi@gmail.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "agentrust",
+      "name": "AgenTrust",
+      "tag": "AI security",
+      "category": "AI & research",
+      "when": "2026 – Present",
+      "role": "Lead AI Security Engineer",
+      "desc": "A security layer that decides whether an AI agent can act, needs approval, or must stop.",
+      "question": "Should an AI agent follow an urgent request?",
+      "long": "An instruction can sound authoritative even when the person giving it has no authority. I took findings from our research on language models and built a way to check an agent’s actions across four tools.",
+      "outcome": "I score each proposed action on authority, alignment, manipulation, and reversibility. The system uses those signals to allow the action, escalate it for review, or block it.",
+      "stack": [
+        "Agent security",
+        "Red teaming",
+        "LLM evaluation"
+      ],
+      "art": 0,
+      "previewTags": 2
+    },
+    {
+      "id": "lumi",
+      "name": "Lumi",
+      "tag": "Assistive tech",
+      "category": "Hardware",
+      "when": "Hacklanta · Oct 2026",
+      "role": "Firmware & computer vision",
+      "desc": "A tactile Braille tutor that turns photos into lessons. I built it for under $40.",
+      "question": "What if you could learn Braille from a photo?",
+      "long": "I built Lumi to make hands-on Braille practice more affordable. My computer vision code turns a photograph into a lesson, and my firmware runs the physical interface.",
+      "outcome": "Seven buttons, six LEDs, and a stepper wheel bring the lesson to life. The prototype cost less than $40 to build.",
+      "stack": [
+        "Arduino",
+        "C++",
+        "Python",
+        "Computer vision"
+      ],
+      "art": 1
+    },
+    {
+      "id": "bomma",
+      "name": "Bomma",
+      "tag": "Personal build",
+      "category": "Hardware",
+      "when": "Personal project",
+      "role": "Hardware & web interface",
+      "desc": "A backpack camera with a physical shutter and a live gallery on my phone.",
+      "question": "Could I leave my phone in my pocket?",
+      "long": "I wanted the simplicity of a disposable camera on my backpack. For my first hardware project, I wired a physical shutter button, status LEDs, a camera module, and a microSD card to an ESP32.",
+      "outcome": "I moved the circuit onto a tiny breadboard, made a case, and got the camera running on battery power. I can take photos with one button and open the live view or gallery on my phone.",
+      "stack": [
+        "ESP32",
+        "OV2640",
+        "microSD",
+        "Embedded web"
+      ],
+      "art": 2
+    },
+    {
+      "id": "tone",
+      "name": "Authority bias in LLMs",
+      "tag": "AI research",
+      "category": "AI & research",
+      "when": "UGA · CHI 2027 submission",
+      "role": "Undergraduate Lead Researcher",
+      "desc": "Changing a prompt’s tone made AI answers 61.3% longer in our study of 540 responses.",
+      "question": "Does sounding like an expert change the answer?",
+      "long": "I led 40 undergraduate, graduate, and PhD researchers in a study of 540 responses from GPT-5.1 and Gemini 3. We changed how prompts sounded and measured what happened to the answers.",
+      "outcome": "Tone alone increased answer length by 61.3%. When prompts sounded like they came from a layperson, responses omitted all six required formulas. An authoritative tone retained 88%. We submitted the study to CHI 2027.",
+      "stack": [
+        "LLM evaluation",
+        "GPT-5.1",
+        "Gemini 3"
+      ],
+      "art": 3
+    },
+    {
+      "id": "voltra",
+      "name": "VOLTra",
+      "tag": "Data visualization",
+      "category": "Data",
+      "when": "Hackalytics · Georgia Tech · 2025",
+      "role": "Full-stack development",
+      "desc": "A map of EV battery recycling gaps across all 50 states, built from federal data.",
+      "question": "Which states have gaps in battery recycling?",
+      "long": "Federal datasets cover the whole country, but recycling decisions often happen at the state level. I built a Python platform that brings government data together so people can compare recycling gaps across all 50 states.",
+      "outcome": "The project estimated that $8.2 billion to $28.3 billion worth of critical minerals go to waste each year.",
+      "stack": [
+        "Python",
+        "Government APIs",
+        "Data visualization"
+      ],
+      "art": 4,
+      "previewTags": 2
+    },
+    {
+      "id": "auditor",
+      "name": "Synthesis Quality Auditor",
+      "tag": "AI evaluation",
+      "category": "AI & research",
+      "when": "2026",
+      "role": "Development & evaluation",
+      "desc": "A tool that checks AI summaries against their sources. It flagged 29 cases of undue agreement.",
+      "question": "Can you trace every claim back to its source?",
+      "long": "An AI summary can sound convincing even as it starts agreeing with a reader at the expense of the evidence. I built and deployed an auditor that uses Llama through Groq to check each generated claim against the source material.",
+      "outcome": "The auditor verified 94.1% of claims and flagged 29 cases where summaries drifted toward agreement with the user.",
+      "stack": [
+        "Llama",
+        "Groq API",
+        "Vercel",
+        "LLM evaluation"
+      ],
+      "art": 5
+    }
+  ],
+  "work": [
+    {
+      "when": "Summer 2027",
+      "title": "Incoming Software Development Engineer Intern",
+      "org": "Amazon",
+      "where": "Seattle, WA",
+      "desc": "I’ll join Amazon in Seattle for a software development engineering internship in summer 2027."
+    },
+    {
+      "when": "Sep 2026 – Present",
+      "title": "Lead AI Security Engineer",
+      "org": "AgenTrust",
+      "where": "Athens, GA",
+      "desc": "I turn our research on authority bias into safeguards for AI agents. I test how agents respond to urgency and impersonation and score proposed actions across four tools."
+    },
+    {
+      "when": "Oct 2026 – Present",
+      "title": "Cybersecurity and Engineering Initiative Lead",
+      "org": "UGA LLM Lab",
+      "where": "Athens, GA",
+      "desc": "The lab director selected me to launch the cybersecurity initiative. I recruited and lead a four-student team building security software and creating research and mentorship opportunities."
+    },
+    {
+      "when": "Jan 2026 – Present",
+      "title": "Undergraduate Lead Researcher",
+      "org": "UGA School of Computing",
+      "where": "Athens, GA",
+      "desc": "I led a 40-person research team studying how tone changes model responses. In nine months we took the project from a research question to a CHI 2027 submission."
+    },
+    {
+      "when": "Sep 2026 – Present",
+      "title": "Project Manager & Researcher",
+      "org": "AI@UGA",
+      "where": "Athens, GA",
+      "desc": "I lead World Models at the Edge. We test four hypotheses across 27 hardware and model configurations, measuring latency, energy use, and three other metrics on GPUs, Jetson Orin, and Qualcomm NPUs."
+    },
+    {
+      "when": "Apr – May 2026",
+      "title": "ML Researcher, RLHF Data",
+      "org": "Spoof",
+      "where": "Remote",
+      "desc": "I completed 50 reinforcement learning from human feedback tasks and made about 2,000 preference comparisons. I wrote a rationale for every judgment and applied that rubric design to our research at UGA."
+    }
+  ],
+  "beyond": [
+    {
+      "org": "SiliconAndhra Manabadi",
+      "title": "Advanced Telugu Teacher",
+      "when": "Aug 2021 – Present",
+      "desc": "I teach weekly classes for more than 20 students and have been teaching Telugu for over five years."
+    },
+    {
+      "org": "PGurus",
+      "title": "Author & Investigative Journalist",
+      "when": "May 2023 – Present",
+      "desc": "My investigations into geopolitics have reached more than 100,000 readers."
+    }
+  ],
+  "skills": {
+    "Languages": "Python, Java, C/C++, SQL (PostgreSQL), JavaScript, R, HTML/CSS",
+    "AI & hardware": "LLM evaluation, agent security, RLHF, computer vision, world models, Jetson Orin, Qualcomm NPU, Arduino",
+    "Libraries & APIs": "pandas, NumPy, Matplotlib, Flask, FastAPI, React, Node.js, Anthropic API, Hugging Face",
+    "Tools": "Git, Docker, GitHub Actions, CI/CD, GCP"
+  }
+}

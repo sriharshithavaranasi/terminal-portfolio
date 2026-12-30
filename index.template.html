@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{name}} · {{tagline}}</title>
+<meta name="description" content="{{name}} builds safeguards for AI agents, researches language models at the University of Georgia, and makes hardware projects.">
+<meta name="theme-color" content="#0b0a12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.ttf" as="font" crossorigin>
+<link rel="preload" href="assets/night-shift.png" as="image">
+<link rel="stylesheet" href="intros/shared/frame.css">
+<link rel="stylesheet" href="glimpse.css">
+<link rel="stylesheet" href="site/editor.css">
+<script defer src="site/content.js"></script>
+<script defer src="site/wheel.js"></script>
+<script defer src="site/terminal.js"></script>
+<script defer src="site/editor.js"></script>
+<script defer src="glimpse.js"></script>
+</head>
+<body id="home">
+{{sprites}}
+<a class="skip" href="#work">Skip to projects</a>
+<header class="frame-top">
+  <div class="wrap navbar">
+    <a href="#home" class="brand" aria-label="{{first}}, home"><img src="favicon.svg" width="35" height="31" alt=""><span>{{terminalUser}}<span class="accent">.dev</span></span></a>
+    <nav id="navigation" aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="switch">
+      <button class="terminal-key" data-terminal aria-haspopup="dialog" aria-label="Open interactive terminal" title="Open interactive terminal (`)">{{icon:terminal}}</button>
+      <a class="resume" href="{{resume}}" target="_blank" rel="noopener" aria-label="Open résumé PDF">{{icon:resume}}<span>Résumé</span></a>
+      <button class="menu-key" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">{{icon:menu}}{{icon:close}}</button>
+    </div>
+  </div>
+</header>
+<main class="stage">
+  <section class="intro" aria-label="Introduction">
+    <div class="studio">
+      <img src="assets/night-shift.png" width="1536" height="1024" alt="Pixel art of a lavender computer, a black cat, and a city under a crescent moon." fetchpriority="high">
+      <i class="glint g1"></i><i class="glint g2"></i><i class="glint g3"></i><i class="glint g4"></i>
+      <i class="scan"></i><i class="blink b1"></i><i class="blink b2"></i>
+      <button class="screen" data-terminal aria-haspopup="dialog" aria-label="Open terminal on the illustrated computer"><span>Open terminal</span></button>
+      <button class="cat" aria-label="Pet the cat" title="Pet the cat">{{icon:heart}}</button>
+    </div>
+    <div class="wrap hello">
+      <p class="hi">{{icon:wave}}Hey, I’m</p>
+      <h1 aria-label="{{name}}">{{first}}<br><span>{{last}}<i aria-hidden="true"></i></span></h1>
+      <p class="intro-text">AI security engineer &amp; <strong>UGA</strong> researcher.<br>Incoming SDE intern at <strong>Amazon</strong>.</p>
+      <div class="cta">
+        <a class="primary" href="#work">{{icon:folder}}View my work</a>
+        <div class="socials">{{socials}}</div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap page-section projects" id="work" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title">{{icon:projects}}Selected work</h2>
+      <div class="filters" role="group" aria-label="Filter projects">{{filters}}</div>
+    </div>
+    <div class="projects-grid">{{projects}}</div>
+    <p class="sr-only" id="result-count" role="status"></p>
+  </section>
+  <section class="wrap page-section roles" id="experience" aria-labelledby="role-title">
+    <div class="section-head"><h2 id="role-title">{{icon:briefcase}}Experience</h2><a class="text-link" aria-label="Download résumé" href="{{resume}}" download>{{icon:resume}}Download résumé</a></div>
+    <div class="jobs">{{jobs}}</div>
+  </section>
+  <section class="wrap page-section about" id="about" aria-labelledby="about-title">
+    <div class="section-head"><h2 id="about-title"><img alt="" width="35" height="32" src="favicon.svg">About me</h2></div>
+    <div class="bio">
+      <div>
+        <p>{{bio}}</p><p>{{extra}}</p>
+        <div class="personal">{{beyond}}</div>
+      </div>
+      <div class="notes">
+        <h3>University of Georgia</h3>
+        <p>Morehead Honors College<br>{{education}}<br>{{date}}</p>
+        <details><summary>Certificates &amp; certifications {{icon:plus}}</summary><p>{{certificates}}</p><p>{{certifications}}</p></details>
+        <details><summary>Technical skills {{icon:plus}}</summary>{{skills}}</details>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Let’s talk{{icon:heart}}</h2>
+      <p>Have a research question, a project idea, or a good hardware story?</p>
+      <div class="address"><a href="mailto:{{email}}">{{email}}</a><button id="copy" aria-label="Copy email address" title="Copy email address">{{icon:copy}}</button></div>
+      <span id="copy-status" role="status"></span>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <a class="byline" href="#home"><img alt="" width="24" height="21" src="favicon.svg">{{name}}</a>
+  <div class="local">{{location}} <span aria-hidden="true">·</span> <time></time></div>
+  <div class="socials">{{socials}}</div>
+</div></footer>
+<dialog class="project" aria-labelledby="project-name">
+  <div class="sheet">
+    <button class="close" aria-label="Close project" autofocus>{{icon:close}}</button>
+    <div id="story"></div>
+    <div class="pager"><button data-step="-1">Previous project</button><button data-step="1">Next project</button></div>
+  </div>
+</dialog>
+<template id="lumi-lab">
+  <section class="demo">
+    <div class="cell" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div>
+      <label for="letter">Try a Braille cell</label>
+      <p>Type a letter to light up its dots.</p>
+      <div class="test-input"><input id="letter" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="1" aria-label="Letter from a to z" value="l"><output for="letter" aria-live="polite"></output></div>
+    </div>
+  </section>
+</template>
+<dialog class="console" aria-labelledby="console-title">
+  <div class="shell">
+    <div class="titlebar">{{icon:terminal}}<h2 id="console-title">{{first}}’s terminal</h2>
+      <button class="close" aria-label="Close terminal">{{icon:close}}</button>
+    </div>
+    <div class="editor">
+      <div class="wheel is-in" aria-label="Browse projects"></div>
+      <div class="pane">
+        <div class="bar" aria-label="Quick commands"><button data-cmd="whoami">whoami</button><button data-cmd="ls">projects</button><button data-cmd="work">experience</button><button data-cmd="theme">themes</button><button data-cmd="help">help</button></div>
+        <div class="buffer" tabindex="0" role="region" aria-live="polite" aria-label="Terminal output"></div>
+        <form class="cmdline" autocomplete="off"><label for="cmd" class="t-caret">&gt;_</label><input type="text" name="cmd" id="cmd" placeholder="Type help to start" spellcheck="false" autocapitalize="none" maxlength="100" aria-label="Portfolio command"><button>Run</button></form>
+      </div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
